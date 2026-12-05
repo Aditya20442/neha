@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Bouquet of Comfort for Neha</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      font-family: Georgia, serif;
+      color: #54444c;
+      background: #fff6f8;
+    }
+
+    .page {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .page.active { display: flex; }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 246, 248, 0.82);
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      width: min(92%, 760px);
+      max-height: 82vh;
+      overflow: auto;
+      padding: 28px;
+      border: 2px solid rgba(255,255,255,.9);
+      border-radius: 30px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 18px 50px rgba(151,106,125,.25);
+    }
+
+    h1 {
+      margin: 8px;
+      color: #b84f78;
+      font-size: clamp(38px, 8vw, 64px);
+    }
+
+    p {
+      font-size: clamp(16px, 2.6vw, 21px);
+      line-height: 1.72;
+    }
+
+    .letter {
+      max-width: 620px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    img {
+      width: min(100%, 520px);
+      height: min(38vh, 330px);
+      object-fit: cover;
+      border: 8px solid white;
+      border-radius: 24px;
+      box-shadow: 0 10px 25px rgba(158,124,137,.35);
+    }
+
+    .nav {
+      position: fixed;
+      z-index: 10;
+      left: 50%;
+      bottom: 16px;
+      display: flex;
+      gap: 8px;
+      transform: translateX(-50%);
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      background: #d97897;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #musicButton { background: #70a98f; }
+
+    @media (max-width: 520px) {
+      .card { padding: 20px 16px; }
+      .nav { bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="page active" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=85')">
+    <div class="card">
+      <h1>For Neha 🌸</h1>
+      <p>Five flower-filled pages, one warm hug, and lots of love.</p>
+      <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=85" alt="Cute kitten">
+    </div>
+  </section>
+
+  <section class="page" style="background-image:url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=85')">
+    <div class="card">
+      <h1>Breathe Slowly 🌿</h1>
+      <p>Dear Neha, you do not have to solve everything today. Take one slow breath, place a hand over your heart, and remind yourself that this moment will pass.</p>
+      <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=900&q=85" alt="Baby rabbit">
+    </div>
+  </section>
+
+  <section class="page" style="background-image:url('https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=1600&q=85')">
+    <div class="card">
+      <h1>For Your Heart 💗</h1>
+      <p>Like flowers appearing after rain, your smile and strength will return. You are allowed to pause, rest, cry, and begin again whenever you are ready.</p>
+      <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=900&q=85" alt="Baby panda">
+    </div>
+  </section>
+
+  <section class="page" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1600&q=85')">
+    <div class="card">
+      <h1>A Letter for Neha 💌</h1>
+      <p class="letter">
+        Dear Neha,<br><br>
+        I hope you remember, especially today, how deeply you matter. Some days can feel heavier than we know how to carry. When that happens, you do not have to hold everything alone. You are allowed to pause, breathe, cry, and ask for comfort. Your feelings are real, but they are not permanent; they do not define who you are or what tomorrow will bring.<br><br>
+        You have survived difficult moments before, and even if it does not feel like strength right now, simply being here is brave. Imagine every flower on this page as a reminder that softness can still grow in uncertain places. Tiny paws are beside you, offering warmth, and good people are thinking of you.<br><br>
+        Please be gentle with yourself. Drink some water, find a quiet place, send a message to someone you trust, and take one small step at a time. Rest is not weakness. Asking for help is not failure. You deserve patience, kindness, and care—especially from yourself.<br><br>
+        Whenever the thoughts feel too loud, hold on to this: you are loved, needed, and never truly alone. Better moments are waiting for you, and I hope this little garden brings even a small smile to your heart.<br><br>
+        With a warm hug, always 🤍
+      </p>
+    </div>
+  </section>
+
+  <section class="page" style="background-image:url('https://images.unsplash.com/photo-1477511801984-4ad318ed9846?auto=format&fit=crop&w=1600&q=85')">
+    <div class="card">
+      <h1>A Sweet Ending 🍫🍬</h1>
+      <p>Here are chocolates and toffees for you, Neha. Have a sweet bite, take your time, and remember: you are loved more than you know.</p>
+      <img src="https://images.unsplash.com/photo-1548907040-4d42eba1c0d4?auto=format&fit=crop&w=900&q=85" alt="Chocolate and sweets">
+    </div>
+  </section>
+
+  <div class="nav" id="nav">
+    <button id="nextButton" type="button">Next →</button>
+    <button id="musicButton" type="button">Play Music 🎵</button>
+  </div>
+
+  <audio id="music" loop preload="none">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const pages = [...document.querySelectorAll(".page")];
+    const nextButton = document.getElementById("nextButton");
+    const music = document.getElementById("music");
+    const musicButton = document.getElementById("musicButton");
+    let currentPage = 0;
+
+    nextButton.addEventListener("click", () => {
+      if (currentPage < pages.length - 1) {
+        pages[currentPage].classList.remove("active");
+        currentPage += 1;
+        pages[currentPage].classList.add("active");
+
+        if (currentPage === pages.length - 1) {
+          nextButton.hidden = true;
+        }
+      }
+    });
+
+    musicButton.addEventListener("click", async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          musicButton.textContent = "Pause Music ⏸";
+        } catch {
+          musicButton.textContent = "Music unavailable";
+        }
+      } else {
+        music.pause();
+        musicButton.textContent = "Play Music 🎵";
+      }
+    });
+  </script>
+</body>
+</html>
